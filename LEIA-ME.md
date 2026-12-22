@@ -19,4 +19,4 @@ No bloco "EDITE AQUI", os slides são ilustrações. Quando houver fotos, coloqu
 O site já tem título, descrição, dados estruturados de negócio local (schema.org), robots.txt e sitemap prontos.
 
 ## Fotos
-As fotos em `fotos/` são do Unsplash (licença gratuita, uso comercial permitido, sem obrigação de crédito). Quando tiver fotos dos trabalhos do Beto, substitua os arquivos `fotos/1.jpg` a `fotos/5.jpg` mantendo os nomes, de preferência na horizontal.
+As fotos em `fotos/` são do Unsplash (licença gratuita, uso comercial permitido, sem obrigação de crédito). As fotos são ilustrativas (a seção se chama "Inspirações para o seu jardim"). Quando tiver fotos dos trabalhos do Beto, substitua os arquivos `fotos/1.jpg` a `fotos/5.jpg` mantendo os nomes, de preferência na horizontal, e mude o título da seção para algo como "Jardins que cuidamos".
