@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://brunofile828-lgtm.github.io/sitemap.xml
