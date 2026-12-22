@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- SEO: se trocar o endereço do site, troque também canonical, og:url, url do JSON-LD, robots.txt e sitemap.xml -->
 <title>Beto Jardins | Jardinagem e paisagismo em Guarapari, Anchieta, Vila Velha e Vitória (ES)</title>
-<meta name="claude:search" content="Site de uma empresa de jardinagem e paisagismo no Espírito Santo, com carrossel de fotos de jardins, lista de serviços, área de atendimento e formulário de orçamento que abre o WhatsApp. Visual verde e amarelo, parecido com um site de pequeno negócio local.">
+<meta name="claude:search" content="Site de uma empresa de jardinagem e paisagismo no Espírito Santo, com carrossel de fotos de jardins, lista de serviços, área de atendimento e formulário de orçamento que abre o WhatsApp. Visual branco com detalhes em verde, parecido com um site de pequeno negócio local.">
 <meta name="description" content="Beto Jardins: corte de grama, poda, plantio, paisagismo, projetos de jardins e manutenção em Anchieta, Guarapari, Vitória, Vila Velha, Piúma e região (ES). Peça seu orçamento grátis pelo WhatsApp.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://brunofile828-lgtm.github.io/">
@@ -14,7 +14,7 @@
 <meta property="og:title" content="Beto Jardins | Jardinagem e paisagismo">
 <meta property="og:description" content="Corte de grama, poda, plantio e manutenção de jardins. Orçamento grátis pelo WhatsApp.">
 <meta property="og:url" content="https://brunofile828-lgtm.github.io/">
-<meta name="theme-color" content="#1f5130">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231f5130'/%3E%3Cpath d='M32 50V26M32 34c-10 0-14-8-14-14 10 0 14 6 14 14zm0-4c8 0 12-6 12-12-8 0-12 5-12 12z' stroke='%23f2b705' stroke-width='4' fill='%23f2b705'/%3E%3C/svg%3E">
 <!-- Dados estruturados para o Google (negócio local). Preencha telefone, cidade e domínio. -->
 <script type="application/ld+json">
@@ -32,134 +32,171 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f7faf3,#0f1f15);--ink:light-dark(#14281b,#e8f1e6);--leaf:#16321f;--leaf2:light-dark(#e3eedb,#183522);--sun:#d9a93a;--muted:light-dark(#4a5f50,#a9bfad);--card:light-dark(#fff,#142a1c)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#fff;--soft:#f3f8f0;--ink:#15261a;--muted:#55665a;--leaf:#1d4a2a;--leaf2:#2f7a43;--mint:#e7f3e1;--mint2:#cfe8c4;--line:#e3ebdf}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Manrope,system-ui,sans-serif;line-height:1.08;margin:0 0 .5em}
-h1{font-size:clamp(34px,5vw,52px);font-weight:800;letter-spacing:-.02em}
-h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;letter-spacing:-.015em}
-h3{font-size:20px;font-weight:600}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.1;margin:0 0 .5em;letter-spacing:-.02em}
+h1{font-size:clamp(36px,5.2vw,56px);font-weight:800}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;color:var(--leaf)}
+h3{font-size:19px;font-weight:700}
 a{color:inherit}
-.w{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
-.falta{background:var(--sun);color:#14281b;padding:0 .3em;border-radius:4px;font-weight:700}
+img{max-width:100%}
+.w{max-width:1200px;margin:auto;padding-inline:clamp(18px,4vw,40px)}
+:focus-visible{outline:3px solid var(--leaf2);outline-offset:3px}
+.kicker{display:inline-block;color:var(--leaf2);font-weight:700;font-size:15px;margin-bottom:10px}
+.lead{color:var(--muted);max-width:38em;margin:0 0 36px;font-size:18px}
+section{padding-block:clamp(56px,8vw,104px)}
+.soft{background:var(--soft)}
 /* topo */
-header{position:sticky;top:0;z-index:5;background:var(--leaf);color:#fff}
-header .w{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
-.logo{font:800 22px Manrope,sans-serif;text-decoration:none;display:flex;gap:8px;align-items:center;margin-right:auto}
-nav{display:flex;gap:4px;flex-wrap:wrap}
-nav a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:700;font-size:15px}
-nav a:hover,nav a:focus-visible{background:#ffffff22}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:8px;background:var(--sun);color:#14281b;font-weight:800;text-decoration:none;border:0;font-size:17px;cursor:pointer;font-family:inherit}
-.btn:hover{filter:brightness(1.05)}
-:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+header{position:sticky;top:0;z-index:10;background:#fffffff2;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:12px 20px;min-height:64px}
+.logo{font-weight:800;font-size:21px;text-decoration:none;display:flex;gap:10px;align-items:center;margin-right:auto;color:var(--leaf)}
+nav{display:flex;gap:2px;flex-wrap:wrap}
+nav a{text-decoration:none;padding:10px 14px;border-radius:8px;font-weight:600;font-size:15px;color:var(--muted)}
+nav a:hover{color:var(--leaf);background:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:10px;background:var(--leaf2);color:#fff;font-weight:700;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit;transition:background .2s,transform .2s}
+.btn:hover{background:var(--leaf);transform:translateY(-1px)}
+.btn.line{background:#fff;color:var(--leaf);border:1.5px solid #ffffffaa}
+.btn.line:hover{background:var(--mint)}
+.btn.sm{min-height:44px;padding:0 18px;font-size:15px}
+@media(max-width:760px){nav{display:none}.logo{font-size:19px}}
 /* hero */
-.hero{background:var(--leaf);color:#fff;padding-block:clamp(28px,5vw,56px) 0}
-.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,48px);align-items:center}
-.hero p{font-size:19px;color:#dfeedd;max-width:34em}
-.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
-.ghost{background:transparent;color:#fff;border:2px solid #ffffff88}
-@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+.hero{position:relative;color:#fff;padding:0;min-height:min(640px,82vh);display:grid;align-items:center;background:#1d4a2a url(fotos/4.jpg) center/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0f2616e6 0%,#0f2616a6 50%,#0f261633 100%)}
+.hero .w{position:relative;width:100%;padding-block:72px}
+.hero .txt{max-width:600px}
+.hero p{font-size:19px;color:#e2eee0;margin:0 0 28px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:36px;font-size:15px;color:#d5e6d2;padding:0;list-style:none}
+.trust li::before{content:"✓";color:#9fd890;font-weight:800;margin-right:8px}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px}
+.card.more{background:var(--leaf2);border-color:var(--leaf2);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.card.more h3,.card.more p{color:#fff}
+.card.more .btn{background:#fff;color:var(--leaf);align-self:flex-start}
+.card{border-radius:14px;padding:28px;background:linear-gradient(150deg,#f4faf1 0%,var(--mint) 50%,var(--mint2) 100%);background-size:200% 200%;border:1px solid #d9ead2;opacity:0;transform:translateY(24px);transition:opacity .6s ease var(--d,0s),transform .6s ease var(--d,0s),box-shadow .3s,background-position .5s}
+.card.on{opacity:1;transform:none}
+.card.on:hover{transform:translateY(-6px);box-shadow:0 18px 40px #1d4a2a1f;background-position:100% 100%;transition:transform .3s,box-shadow .3s,background-position .5s}
+.card .ic{width:52px;height:52px;border-radius:12px;background:#fff;display:grid;place-items:center;margin-bottom:18px;box-shadow:0 2px 8px #1d4a2a14}
+.card svg{width:28px;height:28px;color:var(--leaf2)}
+.card h3{color:var(--leaf)}
+.card p{margin:0;color:var(--muted);font-size:16px}
 /* carrossel */
-.car{position:relative;border-radius:12px;overflow:hidden;background:#0d1f13;box-shadow:0 20px 50px #0006}
+.car{position:relative;border-radius:16px;overflow:hidden;background:var(--soft)}
 .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .track::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;aspect-ratio:16/10}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;aspect-ratio:16/8;margin:0}
+@media(max-width:700px){.slide{aspect-ratio:4/3}}
 .slide img{display:block;width:100%;height:100%;object-fit:cover}
-.slide{background:linear-gradient(135deg,#2c5a37,#16321f)}
-.cap{position:absolute;inset:auto 0 0 0;padding:60px 120px 18px 20px;background:linear-gradient(transparent,#000b);color:#fff;font-size:15px}
-.cap b{display:block;font-family:Manrope,sans-serif;font-size:18px}
-.ctl{position:absolute;right:12px;bottom:12px;display:flex;gap:8px}
-.ctl button{width:44px;height:44px;border-radius:8px;border:1px solid #ffffff66;background:#0006;color:#fff;font-size:22px;cursor:pointer;backdrop-filter:blur(4px)}
-.dots{display:flex;gap:8px;justify-content:center;padding:12px 0 18px}
-.dots button{width:28px;height:4px;border-radius:2px;border:0;padding:0;background:#ffffff55;cursor:pointer}
-.dots button[aria-current=true]{background:var(--sun)}
-.dots{min-height:44px;align-items:center}
-/* seções */
-section{padding-block:clamp(48px,7vw,88px)}
-.lead{color:var(--muted);max-width:40em;margin-bottom:28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
-.card{border-radius:12px;padding:24px;color:#fff;background:linear-gradient(145deg,#6fae63 0%,#2f6b3a 45%,#16321f 100%);background-size:200% 200%;background-position:0 0;box-shadow:0 8px 24px #16321f33;transition:transform .35s ease,box-shadow .35s ease,background-position .6s ease;opacity:0;transform:translateY(24px)}
-.card.on{opacity:1;transform:none;transition:opacity .6s ease var(--d,0s),transform .6s ease var(--d,0s),box-shadow .35s ease,background-position .6s ease}
-.card:hover{transform:translateY(-6px);box-shadow:0 16px 36px #16321f55;background-position:100% 100%}
-.card h3{color:#fff}
-@media(prefers-reduced-motion:reduce){.card,.card.on{opacity:1;transform:none;transition:none}}
-.card svg{width:44px;height:44px;margin-bottom:12px;color:#fff;background:#ffffff22;border-radius:10px;padding:6px}
-.card p{margin:0;color:#e4f1df}
-.band{background:var(--leaf2)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;counter-reset:s;list-style:none;padding:0;margin:0}
-.steps li{counter-increment:s;padding-top:56px;position:relative}
-.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--leaf);color:#fff;display:grid;place-items:center;font:800 20px Manrope,sans-serif}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
-@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
-.areas{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
-.areas li{background:var(--card);border-radius:6px;border:1px solid light-dark(#d5e0cf,#24402d);padding:6px 14px;font-weight:700}
-form{display:grid;gap:14px;background:var(--card);padding:clamp(18px,3vw,28px);border-radius:16px}
-label{font-weight:700;display:grid;gap:6px}
-input,select,textarea{font:16px inherit;font-family:inherit;padding:12px;border-radius:10px;border:2px solid light-dark(#c9d8c4,#2e4a37);background:var(--bg);color:var(--ink);min-height:48px}
+.cap{position:absolute;inset:auto 0 0 0;padding:70px 130px 22px 26px;background:linear-gradient(transparent,#000a);color:#fff;font-size:15px}
+.cap b{display:block;font-size:20px}
+.ctl{position:absolute;right:16px;bottom:18px;display:flex;gap:8px}
+.ctl button{width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--leaf);font-size:22px;cursor:pointer;box-shadow:0 4px 12px #0003}
+.dots{display:flex;gap:8px;justify-content:center;min-height:44px;align-items:center}
+.dots button{width:28px;height:4px;border-radius:2px;border:0;padding:0;background:var(--mint2);cursor:pointer}
+.dots button[aria-current=true]{background:var(--leaf2)}
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--leaf2);color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:16px}
+.steps p{margin:0;color:var(--muted)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.areas{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none;margin:0}
+.areas li{background:var(--mint);color:var(--leaf);border-radius:8px;padding:8px 16px;font-weight:700}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;min-height:56px;display:flex;align-items:center;justify-content:space-between;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--leaf2)}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 18px;color:var(--muted)}
+/* orçamento */
+.cta{background:var(--leaf);color:#fff}
+.cta h2{color:#fff}
+.cta .lead{color:#cfe2cb}
+.cta a.tel{font-size:24px;font-weight:800;text-decoration:none;color:#fff}
+form{display:grid;gap:16px;background:#fff;color:var(--ink);padding:clamp(22px,3vw,34px);border-radius:16px;box-shadow:0 20px 50px #0003}
+label{font-weight:600;display:grid;gap:6px;font-size:15px}
+input,select,textarea{font:16px/1.4 Manrope,system-ui,sans-serif;padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:#fbfdfa;color:var(--ink);min-height:50px}
+input:focus,select:focus,textarea:focus{border-color:var(--leaf2);outline:none;box-shadow:0 0 0 3px var(--mint2)}
 .note{font-size:14px;color:var(--muted);margin:0}
-details{background:var(--card);border-radius:12px;padding:4px 18px;margin-bottom:10px}
-summary{cursor:pointer;font-weight:700;min-height:48px;display:flex;align-items:center}
-footer{background:#14281b;color:#cfe0cc;padding-block:36px;font-size:15px}
-footer .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
-.zap{position:fixed;right:18px;bottom:18px;z-index:6;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px #0004}
+footer{background:#fff;border-top:1px solid var(--line);color:var(--muted);padding-block:32px;font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between}
+footer strong{color:var(--leaf)}
+.zap{position:fixed;right:20px;bottom:20px;z-index:11;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px #0003;transition:transform .2s}
+.zap:hover{transform:scale(1.08)}
 .zap svg{width:32px;height:32px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.card.on{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
 <header>
   <div class="w">
     <a class="logo" href="#inicio" aria-label="Beto Jardins, início">
-      <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#f2b705"/><path d="M32 52V26M32 36c-10 0-15-8-15-15 10 0 15 6 15 15zm0-5c9 0 13-6 13-13-9 0-13 5-13 13z" stroke="#1f5130" stroke-width="4" fill="#1f5130"/></svg>
+      <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#2f7a43"/><path d="M32 52V28M32 38c-10 0-15-8-15-15 10 0 15 6 15 15zm0-5c9 0 13-6 13-13-9 0-13 5-13 13z" fill="#fff"/></svg>
       Beto Jardins
     </a>
     <nav aria-label="Menu principal">
       <a href="#servicos">Serviços</a>
+      <a href="#trabalhos">Trabalhos</a>
       <a href="#como">Como funciona</a>
       <a href="#area">Onde atendemos</a>
-      <a href="#orcamento">Orçamento</a>
     </nav>
+    <a class="btn sm" href="#orcamento">Orçamento grátis</a>
   </div>
 </header>
 
 <main id="inicio">
   <section class="hero" aria-labelledby="t1">
     <div class="w">
-      <div>
-        <h1 id="t1">Jardinagem e paisagismo no litoral do Espírito Santo</h1>
-        <p>Corte de grama, poda, plantio e manutenção para casas, condomínios e empresas. Você cuida da sua rotina, o Beto cuida do seu jardim.</p>
+      <div class="txt">
+        <span class="kicker" style="color:#9fd890">Jardinagem e paisagismo no Espírito Santo</span>
+        <h1 id="t1">Seu jardim bonito e bem cuidado o ano inteiro</h1>
+        <p>Corte de grama, poda, plantio, paisagismo e manutenção para casas, condomínios e empresas em Anchieta, Guarapari, Vitória, Vila Velha, Piúma e região.</p>
         <div class="acts">
           <a class="btn" href="#orcamento">Pedir orçamento grátis</a>
-          <a class="btn ghost" href="#servicos">Ver serviços</a>
+          <a class="btn line" href="#servicos">Ver serviços</a>
         </div>
-      </div>
-      <div>
-        <div class="car" role="region" aria-roledescription="carrossel" aria-label="Fotos de trabalhos">
-          <div class="track" id="track" tabindex="0"></div>
-          <div class="ctl">
-            <button type="button" id="prev" aria-label="Foto anterior">‹</button>
-            <button type="button" id="next" aria-label="Próxima foto">›</button>
-          </div>
-        </div>
-        <div class="dots" id="dots"></div>
+        <ul class="trust">
+          <li>Orçamento sem compromisso</li>
+          <li>Retirada dos resíduos</li>
+          <li>Atendimento pelo WhatsApp</li>
+        </ul>
       </div>
     </div>
   </section>
 
   <section id="servicos" aria-labelledby="t2">
     <div class="w">
+      <span class="kicker">O que fazemos</span>
       <h2 id="t2">Serviços de jardinagem</h2>
       <p class="lead">Do jardim pequeno de casa à área verde de condomínio, com visita e orçamento sem compromisso.</p>
       <div class="grid" id="servs"></div>
     </div>
   </section>
 
-  <section id="como" class="band" aria-labelledby="t3">
+  <section id="trabalhos" class="soft" aria-labelledby="t6">
     <div class="w">
+      <span class="kicker">Trabalhos</span>
+      <h2 id="t6">Jardins que cuidamos</h2>
+      <p class="lead">Alguns tipos de serviço que o Beto faz no dia a dia.</p>
+      <div class="car" role="region" aria-roledescription="carrossel" aria-label="Fotos de trabalhos">
+        <div class="track" id="track" tabindex="0"></div>
+        <div class="ctl">
+          <button type="button" id="prev" aria-label="Foto anterior">‹</button>
+          <button type="button" id="next" aria-label="Próxima foto">›</button>
+        </div>
+      </div>
+      <div class="dots" id="dots"></div>
+    </div>
+  </section>
+
+  <section id="como" aria-labelledby="t3">
+    <div class="w">
+      <span class="kicker">Simples e rápido</span>
       <h2 id="t3">Como funciona</h2>
       <p class="lead">Três passos, sem burocracia.</p>
       <ol class="steps">
@@ -170,11 +207,12 @@ footer .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-betwee
     </div>
   </section>
 
-  <section id="area" aria-labelledby="t4">
+  <section id="area" class="soft" aria-labelledby="t4">
     <div class="w two">
       <div>
+        <span class="kicker">Região</span>
         <h2 id="t4">Onde atendemos</h2>
-        <p class="lead">Atendimento em Anchieta, Guarapari, Vitória, Vila Velha, Piúma e região. Não achou seu bairro? Chame mesmo assim.</p>
+        <p class="lead">Atendimento em Anchieta, Guarapari, Vitória, Vila Velha, Piúma e região. Não achou sua cidade? Chame mesmo assim.</p>
         <ul class="areas">
           <li>Anchieta</li>
           <li>Guarapari</li>
@@ -185,6 +223,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-betwee
         </ul>
       </div>
       <div>
+        <span class="kicker">Dúvidas</span>
         <h2>Perguntas frequentes</h2>
         <details><summary>O orçamento é pago?</summary><p>Não. A visita para orçamento é sem compromisso.</p></details>
         <details><summary>Vocês levam o lixo verde embora?</summary><p>Sim, a retirada dos galhos e da grama cortada faz parte do serviço.</p></details>
@@ -193,19 +232,18 @@ footer .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-betwee
     </div>
   </section>
 
-  <section id="orcamento" class="band" aria-labelledby="t5">
+  <section id="orcamento" class="cta" aria-labelledby="t5">
     <div class="w two">
       <div>
+        <span class="kicker" style="color:#9fd890">Fale com o Beto</span>
         <h2 id="t5">Peça seu orçamento</h2>
         <p class="lead">Preencha e toque em enviar: a mensagem abre pronta no WhatsApp do Beto.</p>
-        <p>WhatsApp: <a href="https://wa.me/5528999009356">(28) 99900-9356</a></p>
+        <p>WhatsApp<br><a class="tel" href="https://wa.me/5528999009356">(28) 99900-9356</a></p>
       </div>
       <form id="f">
         <label>Seu nome<input id="nome" name="nome" autocomplete="name" required></label>
         <label>Cidade e bairro<input id="bairro" name="bairro"></label>
-        <label>Serviço
-          <select id="serv" name="serv"></select>
-        </label>
+        <label>Serviço<select id="serv" name="serv"></select></label>
         <label>Detalhes<textarea id="msg" name="msg" rows="3" placeholder="Tamanho do jardim, melhor dia, etc."></textarea></label>
         <button class="btn" type="submit">Enviar pelo WhatsApp</button>
         <p class="note" id="aviso" role="status"></p>
@@ -216,9 +254,8 @@ footer .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-betwee
 
 <footer>
   <div class="w">
-    <div><strong>Beto Jardins</strong><br>Jardinagem e paisagismo · Anchieta, Guarapari, Vitória, Vila Velha, Piúma e região (ES)</div>
-    <div>WhatsApp: <a href="https://wa.me/5528999009356">(28) 99900-9356</a></div>
-    <div>© <span id="ano"></span> Beto Jardins</div>
+    <div><strong>Beto Jardins</strong> · Jardinagem e paisagismo · Anchieta, Guarapari, Vitória, Vila Velha, Piúma e região (ES)</div>
+    <div>WhatsApp: <a href="https://wa.me/5528999009356">(28) 99900-9356</a> · © <span id="ano"></span></div>
   </div>
 </footer>
 
@@ -229,7 +266,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-betwee
 <script>
 {
   // ====== EDITE AQUI ======
-  // Número do WhatsApp só com dígitos, com 55 e DDD. Ex.: "5511987654321"
+  // Número do WhatsApp só com dígitos, com 55 e DDD.
   const WHATS = "5528999009356";
 
   const servicos = [
@@ -253,16 +290,28 @@ footer .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-betwee
   // ========================
 
   const $ = id => document.getElementById(id);
+
+  $('servs').innerHTML = servicos.map(([t, d, p]) =>
+    `<article class="card"><div class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="${p}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>${t}</h3><p>${d}</p></article>`).join('') + `<article class="card more"><div><h3>Precisa de outro serviço?</h3><p>Conte o que você precisa. Se for de jardim, a gente resolve.</p></div><a class="btn sm" href="#orcamento">Falar com o Beto</a></article>`;
+  $('serv').innerHTML = servicos.map(([t]) => `<option>${t}</option>`).join('') + '<option>Outro</option>';
+
+  const cards = [...document.querySelectorAll('.card')];
+  cards.forEach((c, i) => c.style.setProperty('--d', (i % 3) * 0.12 + 's'));
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), {threshold: .15});
+    cards.forEach(c => io.observe(c));
+  } else cards.forEach(c => c.classList.add('on'));
+
   $('track').innerHTML = slides.map(([src, t, d], i) =>
-    `<figure class="slide" style="margin:0" role="group" aria-roledescription="slide" aria-label="${i+1} de ${slides.length}: ${t}">
-      <img src="${src}" alt="${t}: ${d}" ${i ? 'loading="lazy"' : ''} width="1200" height="750">
+    `<figure class="slide" role="group" aria-roledescription="slide" aria-label="${i+1} de ${slides.length}: ${t}">
+      <img src="${src}" alt="${t}: ${d}" ${i ? 'loading="lazy"' : ''} width="1400" height="875">
       <figcaption class="cap"><b>${t}</b>${d}</figcaption>
     </figure>`).join('');
   $('dots').innerHTML = slides.map((s, i) => `<button type="button" aria-label="Ir para foto ${i+1}"></button>`).join('');
 
   const track = $('track'), dots = [...$('dots').children];
   const cur = () => Math.round(track.scrollLeft / track.clientWidth);
-  const go = i => { const n = slides.length; i = (i + n) % n; track.children[i].scrollIntoView({behavior: 'smooth', block: 'nearest', inline: 'start'}); };
+  const go = i => { const n = slides.length; i = (i + n) % n; track.scrollTo({left: i * track.clientWidth, behavior: 'smooth'}); };
   const mark = () => dots.forEach((d, i) => d.setAttribute('aria-current', i === cur()));
   $('prev').onclick = () => go(cur() - 1);
   $('next').onclick = () => go(cur() + 1);
@@ -277,15 +326,6 @@ footer .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-betwee
   ['pointerleave', 'focusout'].forEach(e => car.addEventListener(e, () => paused = false));
   if (!calm) setInterval(() => { if (!paused && !document.hidden) go(cur() + 1); }, 5000);
 
-  $('servs').innerHTML = servicos.map(([t, d, p]) =>
-    `<article class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="${p}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>${t}</h3><p>${d}</p></article>`).join('');
-  const cards = [...document.querySelectorAll('.card')];
-  cards.forEach((c, i) => c.style.setProperty('--d', (i % 3) * 0.12 + 's'));
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), {threshold: .15});
-    cards.forEach(c => io.observe(c));
-  } else cards.forEach(c => c.classList.add('on'));
-  $('serv').innerHTML = servicos.map(([t]) => `<option>${t}</option>`).join('') + '<option>Outro</option>';
   $('ano').textContent = new Date().getFullYear();
 
   const zapUrl = txt => `https://wa.me/${WHATS}?text=${encodeURIComponent(txt)}`;
@@ -293,7 +333,6 @@ footer .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-betwee
   $('f').addEventListener('submit', e => {
     e.preventDefault();
     const txt = `Olá, Beto! Sou ${$('nome').value}${$('bairro').value ? ', de ' + $('bairro').value : ''}. Quero orçamento de: ${$('serv').value}. ${$('msg').value}`;
-    if (!WHATS) { $('aviso').textContent = 'O número do WhatsApp ainda não foi configurado no site.'; return; }
     $('aviso').textContent = 'Abrindo o WhatsApp...';
     location.href = zapUrl(txt);
   });
